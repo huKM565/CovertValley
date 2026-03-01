@@ -1,0 +1,43 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+/[Vv]ideoCaptures/
+
+# Автоматически генерируемые файлы решений Visual Studio / Rider / VS Code
+ExportedObj/
+.vs/
+.gradle/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Unity3D зарезервированные файлы
+Assets/AssetStoreTools*
+
+# Файлы сборки (Build)
+*.apk
+*.unitypackage
+*.app
+
+# Кэш краш-репортов
+sysinfo.txt
+
+# Специфические файлы ОС
+.DS_Store
+Thumbs.db
