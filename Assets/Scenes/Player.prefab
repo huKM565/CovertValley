@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 8595342760143060352}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -180,7 +180,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 840ab013c5cfb1dcea464f4e436a9abf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  moveSpeed: 5
+  moveSpeed: 3
   rb: {fileID: 782174642874720984}
 --- !u!95 &8595342760143060352
 Animator:

@@ -28,8 +28,11 @@ public class LightableObject : MonoBehaviour
         
         foreach (SpriteRenderer light in allLights)
         {
-
-            light.enabled = _isActive;
+            if (light != null)
+            {
+                Debug.Log("OK");
+                light.gameObject.SetActive(_isActive);
+            }
         }
     }
 }

@@ -163,9 +163,25 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 218455963186983168, guid: 7c4f4f828684bf5adad0b055ac45136b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 791554852559373091, guid: 7c4f4f828684bf5adad0b055ac45136b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3011024734773412070, guid: 7c4f4f828684bf5adad0b055ac45136b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7311468510441879080, guid: 7c4f4f828684bf5adad0b055ac45136b, type: 3}
       propertyPath: m_Name
       value: iron_tower
+      objectReference: {fileID: 0}
+    - target: {fileID: 8191394885096765251, guid: 7c4f4f828684bf5adad0b055ac45136b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8438540630898258113, guid: 7c4f4f828684bf5adad0b055ac45136b, type: 3}
       propertyPath: m_LocalPosition.x
