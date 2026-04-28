@@ -41,12 +41,18 @@ public class Player : MonoBehaviour
         rb.MovePosition(rb.position + movement * moveSpeed * Time.fixedDeltaTime);
     }
 
-    public void Die() 
+    public void Die()
     {
         if (_isDead) return;
 
         _isDead = true;
-        Debug.Log("Игрок погиб!");
+
+        if (StarTracker.Instance != null)
+        {
+            SaveData data = SaveManager.Load<SaveData>();
+            data.SetDied(StarTracker.Instance.levelNumber, true);
+            SaveManager.Save(data);
+        }
 
         if (_animator != null) {
             _animator.SetTrigger("Dead");
