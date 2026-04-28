@@ -13,7 +13,7 @@ public class Lever : MonoBehaviour
     public Sprite downSprite;
 
     [Header("Settings")]
-    public float returnDelay = 3.0f; // Через сколько секунд свет включится обратно
+    public float returnDelay = 25.0f; // Через сколько секунд свет включится обратно
 
     private bool _isUp = true;
     private bool _playerInRange = false;
