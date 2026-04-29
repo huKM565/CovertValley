@@ -10,14 +10,15 @@ public class NextLevel : MonoBehaviour
     {
         if (!other.CompareTag("Player")) return;
 
-        int collected = 0;
+        int collected = 1 + StarTracker.Instance.GetCollected();
+
+        Debug.Log(collected);
 
         if (StarTracker.Instance != null)
         {
             SaveData data = SaveManager.Load<SaveData>();
             var starTracker = StarTracker.Instance;
 
-            collected = starTracker.GetCollected();
             data.SetStars(starTracker.levelNumber, collected);
             data.SetDied(starTracker.levelNumber, false);
 

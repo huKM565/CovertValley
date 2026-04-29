@@ -18,13 +18,6 @@ public class StarTracker : MonoBehaviour
     public void Collect()
     {
         _collected++;
-
-        SaveData data = SaveManager.Load<SaveData>();
-        if (_collected > data.GetStars(levelNumber))
-        {
-            data.SetStars(levelNumber, _collected);
-            SaveManager.Save(data);
-        }
     }
 
     public int GetCollected() => _collected;

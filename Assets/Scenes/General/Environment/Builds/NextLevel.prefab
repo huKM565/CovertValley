@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 7339900685582525239}
   - component: {fileID: 3728132663781552795}
   - component: {fileID: 2023196235487739339}
+  - component: {fileID: 3092470593719603247}
   m_Layer: 0
   m_Name: NextLevel
   m_TagString: Untagged
@@ -279,3 +280,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 5, y: 4.59}
   m_EdgeRadius: 0
+--- !u!114 &3092470593719603247
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9082413404758938025}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ea39f450862b77febd36a20005c679c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::NextLevel
+  nextSceneName: 
+  levelCompletePanel: {fileID: 0}

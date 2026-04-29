@@ -1,13 +1,14 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class LevelCompletePanel : MonoBehaviour
 {
     [Header("Stars")]
-    public GameObject starPrefab;
-    public Transform starsContainer;
+    public Image starPrefab;
+    public RectTransform starsContainer;
     public int maxStars = 3;
-    public float starSpacing = 0.1f;
+    public float starSpacing = 120f;
 
     private string _nextSceneName;
 
@@ -24,11 +25,13 @@ public class LevelCompletePanel : MonoBehaviour
 
         float startX = -(maxStars - 1) * starSpacing / 2f;
 
+        Debug.Log(collected);
+
         for (int i = 0; i < maxStars; i++)
         {
-            GameObject star = Instantiate(starPrefab, starsContainer);
-            star.transform.localPosition = new Vector3(startX + i * starSpacing, 0f, 0f);
-            star.SetActive(i < collected);
+            Image star = Instantiate(starPrefab, starsContainer);
+            star.rectTransform.anchoredPosition = new Vector2(startX + i * starSpacing, 0f);
+            star.enabled = i < collected;
         }
     }
 
