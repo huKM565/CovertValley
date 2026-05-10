@@ -3,8 +3,9 @@ using UnityEngine.SceneManagement;
 public class NextLevel : MonoBehaviour
 {
     [Header("Settings")]
-    public string nextSceneName;
     public LevelCompletePanel levelCompletePanel;
+
+    private const string nextSceneName = "LevelMap";
 
     private void OnTriggerEnter2D(Collider2D other)
     {

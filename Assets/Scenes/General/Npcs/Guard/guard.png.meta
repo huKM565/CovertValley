@@ -120,7 +120,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 12
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -172,10 +172,10 @@ TextureImporter:
       name: guard_0
       rect:
         serializedVersion: 2
-        x: 52
-        y: 422
-        width: 63
-        height: 108
+        x: 0
+        y: 171
+        width: 55
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -194,10 +194,10 @@ TextureImporter:
       name: guard_1
       rect:
         serializedVersion: 2
-        x: 229
-        y: 422
-        width: 63
-        height: 108
+        x: 57
+        y: 171
+        width: 55
+        height: 34
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -213,35 +213,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: guard_2
-      rect:
-        serializedVersion: 2
-        x: 393
-        y: 422
-        width: 63
-        height: 108
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e081e0b3fcf8f6080800000000000000
-      internalID: -9191970194228111346
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: guard_3
       rect:
         serializedVersion: 2
-        x: 572
-        y: 421
-        width: 62
-        height: 109
+        x: 0
+        y: 95
+        width: 55
+        height: 39
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -257,23 +235,111 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: guard_5
+      name: guard_4
       rect:
         serializedVersion: 2
-        x: 907
-        y: 427
-        width: 62
-        height: 103
+        x: 67
+        y: 95
+        width: 55
+        height: 39
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 550fcecedcc3f34f0800000000000000
-      internalID: -846891349781450667
+      spriteID: 2651e0bfc9c1779618fe91b891f448f1
+      internalID: -9149248715622306189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 54
+        width: 54
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d7370ff602056ef3b00837a9c65f48c
+      internalID: -6968396128803751677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_7
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 54
+        width: 55
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 381603e01772398d88d9dcfb6ed668d0
+      internalID: 5333932012358281286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_8
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 135
+        width: 55
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aad205e24bc8021afa9a33cb82102fdc
+      internalID: -14562219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: guard_9
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 134
+        width: 55
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d9cbbbd0ab211d1b85f487067d8ae57
+      internalID: 2065552898
       vertices: []
       indices: 
       edges: []
@@ -296,28 +362,15 @@ TextureImporter:
     nameFileIdTable:
       guard_0: 8426817888908902439
       guard_1: -6557464283307180578
-      guard_10: 1966852067890781161
-      guard_11: 1288389041190039405
-      guard_12: -7288734126126170296
-      guard_13: -9215942613279108191
-      guard_14: -7055331182149901989
-      guard_15: -5138339988056334515
-      guard_16: -2313040160306938791
-      guard_17: 6561676747374736519
-      guard_18: -5426064798758636520
-      guard_19: 6972253306760808524
+      guard_10: 240259314
       guard_2: -9191970194228111346
-      guard_20: -1842150429714099701
-      guard_21: -6687411361784145963
-      guard_22: 4162573845163369854
-      guard_23: -2404668892193936260
       guard_3: 4089389326833356611
       guard_4: -9149248715622306189
       guard_5: -846891349781450667
       guard_6: -6968396128803751677
       guard_7: 5333932012358281286
-      guard_8: 5541098106653048961
-      guard_9: -6815513450890391225
+      guard_8: -14562219
+      guard_9: 2065552898
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
