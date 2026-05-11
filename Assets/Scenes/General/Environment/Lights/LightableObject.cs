@@ -25,14 +25,11 @@ public class LightableObject : MonoBehaviour
     private void UpdateLights()
     {
         if (allLights == null) return;
-        
+
         foreach (SpriteRenderer light in allLights)
         {
             if (light != null)
-            {
-                Debug.Log("OK");
                 light.gameObject.SetActive(_isActive);
-            }
         }
     }
 }

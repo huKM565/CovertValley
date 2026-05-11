@@ -27,7 +27,7 @@ RectTransform:
   m_GameObject: {fileID: 4523161783708551813}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 5.2125, y: 4.2989693, z: 4.2989693}
+  m_LocalScale: {x: 0.7125, y: 0.58762884, z: 0.58762884}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}

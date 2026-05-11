@@ -16,7 +16,7 @@ public class star : MonoBehaviour
         if (pickupSound != null)
             AudioSource.PlayClipAtPoint(pickupSound, transform.position);
 
-        StarTracker.Instance?.Collect();
+        StarTrigger.Instance?.Collect();
         Destroy(gameObject);
     }
 }

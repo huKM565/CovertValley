@@ -1,11 +1,8 @@
 using UnityEngine;
 
-public class StarTracker : MonoBehaviour
+public class StarTrigger : MonoBehaviour
 {
-    public static StarTracker Instance { get; private set; }
-
-    [Header("Settings")]
-    public int levelNumber = 1;
+    public static StarTrigger Instance { get; private set; }
 
     private int _collected;
 
@@ -15,10 +12,7 @@ public class StarTracker : MonoBehaviour
         Instance = this;
     }
 
-    public void Collect()
-    {
-        _collected++;
-    }
+    public void Collect() => _collected++;
 
     public int GetCollected() => _collected;
 }

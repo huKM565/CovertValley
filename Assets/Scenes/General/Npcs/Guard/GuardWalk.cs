@@ -6,7 +6,9 @@ public class GuardWalk : MonoBehaviour
 {
     public List<Transform> waypoints;
     public float speed = 2f;
+    public float speedVariance = 0.5f;
     public float waitTime = 1.5f;
+    public float waitTimeVariance = 0.5f;
 
     [Header("Sprites")]
     public SpriteRenderer spriteRenderer;
@@ -19,16 +21,18 @@ public class GuardWalk : MonoBehaviour
     public float bobHeight = 0.05f;
     public float bobSpeed = 8f;
 
-    private int _currentPointIndex = 0;
-    private bool _isWaiting = false;
+    private int _currentPointIndex;
+    private bool _isWaiting;
     private Transform _spriteTransform;
-    private float _bobTimer = 0f;
-    private bool _isHorizontal = false;
+    private float _bobTimer;
+    private bool _isHorizontal;
+    private float _actualSpeed;
 
     void Start()
     {
         _spriteTransform = spriteRenderer.transform;
         spriteRenderer.sprite = spriteForward;
+        _actualSpeed = speed + Random.Range(-speedVariance, speedVariance);
     }
 
     void Update()
@@ -36,7 +40,7 @@ public class GuardWalk : MonoBehaviour
         if (waypoints.Count == 0 || _isWaiting) return;
 
         Transform target = waypoints[_currentPointIndex];
-        transform.position = Vector2.MoveTowards(transform.position, target.position, speed * Time.deltaTime);
+        transform.position = Vector2.MoveTowards(transform.position, target.position, _actualSpeed * Time.deltaTime);
 
         Vector3 direction = target.position - transform.position;
         if (direction != Vector3.zero)
@@ -58,8 +62,7 @@ public class GuardWalk : MonoBehaviour
             }
 
             _bobTimer += Time.deltaTime * bobSpeed;
-            float bob = Mathf.Sin(_bobTimer) * bobHeight;
-            transform.position += transform.TransformDirection(_isHorizontal ? new Vector3(0, bob, 0) : new Vector3(bob / 3f, 0, 0));
+            _spriteTransform.localPosition = new Vector3(0, Mathf.Sin(_bobTimer) * bobHeight, 0);
         }
 
         if (Vector2.Distance(transform.position, target.position) < 0.1f)
@@ -69,7 +72,8 @@ public class GuardWalk : MonoBehaviour
     IEnumerator WaitAtPoint()
     {
         _isWaiting = true;
-        yield return new WaitForSeconds(waitTime + new System.Random().Next(0, (int)waitTime));
+        float actualWait = waitTime + Random.Range(-waitTimeVariance, waitTimeVariance);
+        yield return new WaitForSeconds(actualWait);
         _currentPointIndex = (_currentPointIndex + 1) % waypoints.Count;
         _isWaiting = false;
     }

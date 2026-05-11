@@ -1,9 +1,12 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+
 public class NextLevel : MonoBehaviour
 {
     [Header("Settings")]
     public LevelCompletePanel levelCompletePanel;
+    public float timeLimit = 60f;
+    public int levelNumber = 1;
 
     private const string nextSceneName = "LevelMap";
 
@@ -11,20 +14,18 @@ public class NextLevel : MonoBehaviour
     {
         if (!other.CompareTag("Player")) return;
 
-        int collected = 1 + StarTracker.Instance.GetCollected();
+        var starTracker = StarTrigger.Instance;
+        if (starTracker == null) return;
 
-        Debug.Log(collected);
+        int collected = 1 + starTracker.GetCollected();
+        if (Time.timeSinceLevelLoad <= timeLimit)
+            collected++;
 
-        if (StarTracker.Instance != null)
-        {
-            SaveData data = SaveManager.Load<SaveData>();
-            var starTracker = StarTracker.Instance;
+        collected = Mathf.Min(collected, 3);
 
-            data.SetStars(starTracker.levelNumber, collected);
-            data.SetDied(starTracker.levelNumber, false);
-
-            SaveManager.Save(data);
-        }
+        SaveData data = SaveManager.Load<SaveData>();
+        data.SetStars(levelNumber, collected);
+        SaveManager.Save(data);
 
         if (levelCompletePanel != null)
             levelCompletePanel.Show(collected, nextSceneName);

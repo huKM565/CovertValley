@@ -1,0 +1,190 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4388035026171760131
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1728265942663520347}
+  m_Layer: 0
+  m_Name: Center
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1728265942663520347
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4388035026171760131}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2528227085926750618}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &5276458354455816926
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2528227085926750618}
+  - component: {fileID: 3806707915035901938}
+  m_Layer: 0
+  m_Name: RotatingDirtLight
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2528227085926750618
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5276458354455816926}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 27.02, y: -6.82321, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1728265942663520347}
+  - {fileID: 8141202929580883806}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3806707915035901938
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5276458354455816926}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8cae3b95a94b8f39eb5889cb613736ec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LightableObject
+  allLights:
+  - {fileID: 8942367835441737100}
+  _isActive: 1
+--- !u!1001 &2675903352623378833
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2528227085926750618}
+    m_Modifications:
+    - target: {fileID: 2766565263448350687, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_Name
+      value: DirtLight
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.7199278
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.4487733
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.3846688
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2766565263448350687, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 7226889070907406979}
+  m_SourcePrefab: {fileID: 100100000, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+--- !u!1 &235989937539952206 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2766565263448350687, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+  m_PrefabInstance: {fileID: 2675903352623378833}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7226889070907406979
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 235989937539952206}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22a769e82bff22d7aaf4266396b87439, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RotatingLight
+  pivot: {fileID: 1728265942663520347}
+  radius: 2
+  speed: 90
+  radiusVariance: 0.3
+  speedVariance: 20
+--- !u!4 &8141202929580883806 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6186233973172932303, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+  m_PrefabInstance: {fileID: 2675903352623378833}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &8942367835441737100 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 6429763409147239453, guid: 7794efb0a55f6e32886d07a231fa9345, type: 3}
+  m_PrefabInstance: {fileID: 2675903352623378833}
+  m_PrefabAsset: {fileID: 0}

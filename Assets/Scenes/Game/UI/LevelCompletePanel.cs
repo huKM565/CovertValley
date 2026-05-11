@@ -8,7 +8,7 @@ public class LevelCompletePanel : MonoBehaviour
     public Image starPrefab;
     public RectTransform starsContainer;
     public int maxStars = 3;
-    public float starSpacing = 120f;
+    public float starSpacing = 30f;
 
     private string _nextSceneName;
 
