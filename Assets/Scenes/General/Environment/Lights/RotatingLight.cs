@@ -12,17 +12,18 @@ public class RotatingLight : MonoBehaviour
     public float speedVariance = 40f;
 
     [Header("Случайный радиус")]
-    public float radiusChangeSpeed = 2f;
+    public float radiusSmoothTime = 1.5f;
 
     private float _angle;
     private float _actualSpeed;
     private float _currentRadius;
     private float _targetRadius;
+    private float _radiusVelocity;
 
     private void Start()
     {
         _actualSpeed = speed + Random.Range(-speedVariance, speedVariance);
-        _currentRadius = radius;
+        _currentRadius = RandomRadius();
         _targetRadius = RandomRadius();
     }
 
@@ -32,8 +33,8 @@ public class RotatingLight : MonoBehaviour
 
         _angle += _actualSpeed * Time.deltaTime;
 
-        _currentRadius = Mathf.MoveTowards(_currentRadius, _targetRadius, radiusChangeSpeed * Time.deltaTime);
-        if (Mathf.Approximately(_currentRadius, _targetRadius))
+        _currentRadius = Mathf.SmoothDamp(_currentRadius, _targetRadius, ref _radiusVelocity, radiusSmoothTime);
+        if (Mathf.Abs(_currentRadius - _targetRadius) < 0.01f)
             _targetRadius = RandomRadius();
 
         float rad = _angle * Mathf.Deg2Rad;
