@@ -370192,6 +370192,30 @@ PrefabInstance:
       propertyPath: levelCompletePanel
       value: 
       objectReference: {fileID: 684891959}
+    - target: {fileID: 4713111253871209932, guid: 1b8dd6c9c46a991be807e6314db28602, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4713111253871209932, guid: 1b8dd6c9c46a991be807e6314db28602, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4713111253871209932, guid: 1b8dd6c9c46a991be807e6314db28602, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4713111253871209932, guid: 1b8dd6c9c46a991be807e6314db28602, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4713111253871209932, guid: 1b8dd6c9c46a991be807e6314db28602, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -97
+      objectReference: {fileID: 0}
+    - target: {fileID: 4713111253871209932, guid: 1b8dd6c9c46a991be807e6314db28602, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -15
+      objectReference: {fileID: 0}
     - target: {fileID: 7437892178395443726, guid: 1b8dd6c9c46a991be807e6314db28602, type: 3}
       propertyPath: m_LocalPosition.x
       value: 83.09336
