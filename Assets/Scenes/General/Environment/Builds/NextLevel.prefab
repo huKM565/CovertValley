@@ -396,7 +396,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::NextLevel
   levelCompletePanel: {fileID: 0}
-  timeLimit: 60
+  timeLimit: 90
   levelNumber: 1
 --- !u!1001 &5357288646110921349
 PrefabInstance:
